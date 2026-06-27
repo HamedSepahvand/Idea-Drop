@@ -25,6 +25,21 @@ const Header = () => {
           >
             + New Idea
           </Link>
+          {/* Auth Buttons */}
+          <div className="flex items-center space-x-1 border-l border-gray-400">
+            <Link
+              to="/login"
+              className="text-gray-600 hover:text-gray-800 font-medium transition px-3 py-2 leading-none"
+            >
+              Login
+            </Link>
+            <Link
+              to="/register"
+              className="bg-gray-200 hover:bg-gray-300 rounded-lg font-medium transition px-3 py-2 leading-none"
+            >
+              Sign up
+            </Link>
+          </div>
         </nav>
       </div>
     </header>
