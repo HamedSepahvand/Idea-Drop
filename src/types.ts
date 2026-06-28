@@ -6,4 +6,5 @@ export type IdeaType = {
   tags: string;
   createdAt: string;
   editedAt?: string;
+  user?: string;
 };

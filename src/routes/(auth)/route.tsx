@@ -1,6 +1,5 @@
-import IdeaCardHome from "#/components/IdeaCardHome";
 import { createFileRoute, Outlet } from "@tanstack/react-router";
-import { Lightbulb, Link } from "lucide-react";
+import { Lightbulb } from "lucide-react";
 
 export const Route = createFileRoute("/(auth)")({
   component: AuthLayout,
